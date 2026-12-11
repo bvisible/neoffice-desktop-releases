@@ -20,13 +20,13 @@ Neodesk vit dans la barre des menus du Mac et dans la zone de notification de Wi
 
 ## Télécharger
 
-Version actuelle : **0.5.9** — [toutes les versions](https://github.com/bvisible/neoffice-desktop-releases/releases)
+Version actuelle : **1.5.0** — [toutes les versions](https://github.com/bvisible/neoffice-desktop-releases/releases)
 
 | Ordinateur | Fichier |
 | --- | --- |
-| Mac avec puce Apple (M1 et suivants) | [neoffice-desktop-0.5.9-arm64.dmg](https://github.com/bvisible/neoffice-desktop-releases/releases/download/v0.5.9/neoffice-desktop-0.5.9-arm64.dmg) |
-| Mac avec processeur Intel | [neoffice-desktop-0.5.9-x64.dmg](https://github.com/bvisible/neoffice-desktop-releases/releases/download/v0.5.9/neoffice-desktop-0.5.9-x64.dmg) |
-| Windows 10 et 11 | [neoffice-desktop-0.5.9-setup.exe](https://github.com/bvisible/neoffice-desktop-releases/releases/download/v0.5.9/neoffice-desktop-0.5.9-setup.exe) |
+| Mac avec puce Apple (M1 et suivants) | [neoffice-desktop-1.5.0-arm64.dmg](https://github.com/bvisible/neoffice-desktop-releases/releases/download/v1.5.0/neoffice-desktop-1.5.0-arm64.dmg) |
+| Mac avec processeur Intel | [neoffice-desktop-1.5.0-x64.dmg](https://github.com/bvisible/neoffice-desktop-releases/releases/download/v1.5.0/neoffice-desktop-1.5.0-x64.dmg) |
+| Windows 10 et 11 | [neoffice-desktop-1.5.0-setup.exe](https://github.com/bvisible/neoffice-desktop-releases/releases/download/v1.5.0/neoffice-desktop-1.5.0-setup.exe) |
 
 Sur Mac, macOS 12 ou plus récent. Pour savoir quel Mac vous avez : menu Pomme, « À propos de ce Mac », ligne « Puce » ou « Processeur ».
 
@@ -166,6 +166,10 @@ Les canaux et les messages directs de Neoffice, avec la mise en page, les fichie
   <img alt="Le chat en fenêtre : les conversations à gauche, la conversation ouverte à droite, avec ses réactions" src="images/neodesk-window-chat-light.webp">
 </picture>
 
+### Le téléphone
+
+Si vous prenez les appels de l'entreprise dans Neoffice, l'onglet Téléphone montre vos collègues et leur disponibilité, vos favoris, vos contacts, les appels récents et le clavier : on appelle un poste interne ou un numéro externe. Un appel qui arrive sonne sur l'ordinateur, avec une notification et le nom de qui appelle ; on répond, on refuse ou on raccroche depuis Neodesk. Tant que Neodesk tourne, la ligne reste ouverte sur l'ordinateur, et le téléphone de Neoffice ouvert dans le navigateur du même ordinateur se tait. Les Réglages choisissent le haut-parleur et le micro ; les touches d'un casque répondent, raccrochent et coupent le micro.
+
 ### Sur Windows
 
 Le même Neodesk, dans la zone de notification, juste au-dessus de la barre des tâches.
@@ -193,6 +197,8 @@ Neodesk cherche une nouvelle version au démarrage, puis toutes les 6 heures, et
 **Plusieurs Neoffice ?** Ajoutez-les dans les Réglages et passez de l'une à l'autre. Un seul chrono tourne, toutes instances confondues.
 
 **Pourquoi le courrier ou le calendrier n'apparaît-il pas ?** Ils s'ouvrent en fenêtre. Le courrier demande une boîte mail ouverte pour vous dans Neoffice ; le calendrier, l'agenda de Neoffice. Votre administrateur les active.
+
+**Fermer la fenêtre quitte-t-il Neodesk ?** Non : la croix range la fenêtre, et Neodesk reste dans la barre des menus (Windows : la zone de notification). Le chrono tourne et les appels sonnent toujours. Pour quitter : Réglages, « Quitter Neodesk ».
 
 **Comment désinstaller ?** Mac : quittez Neodesk (Réglages, « Quitter Neodesk ») et glissez-le à la corbeille. Windows : Paramètres, Applications, Neodesk, Désinstaller.
 
