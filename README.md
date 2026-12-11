@@ -20,13 +20,13 @@ Neodesk vit dans la barre des menus du Mac et dans la zone de notification de Wi
 
 ## Télécharger
 
-Version actuelle : **1.5.0** — [toutes les versions](https://github.com/bvisible/neoffice-desktop-releases/releases)
+Version actuelle : **1.5.1** — [toutes les versions](https://github.com/bvisible/neoffice-desktop-releases/releases)
 
 | Ordinateur | Fichier |
 | --- | --- |
-| Mac avec puce Apple (M1 et suivants) | [neoffice-desktop-1.5.0-arm64.dmg](https://github.com/bvisible/neoffice-desktop-releases/releases/download/v1.5.0/neoffice-desktop-1.5.0-arm64.dmg) |
-| Mac avec processeur Intel | [neoffice-desktop-1.5.0-x64.dmg](https://github.com/bvisible/neoffice-desktop-releases/releases/download/v1.5.0/neoffice-desktop-1.5.0-x64.dmg) |
-| Windows 10 et 11 | [neoffice-desktop-1.5.0-setup.exe](https://github.com/bvisible/neoffice-desktop-releases/releases/download/v1.5.0/neoffice-desktop-1.5.0-setup.exe) |
+| Mac avec puce Apple (M1 et suivants) | [neoffice-desktop-1.5.1-arm64.dmg](https://github.com/bvisible/neoffice-desktop-releases/releases/download/v1.5.1/neoffice-desktop-1.5.1-arm64.dmg) |
+| Mac avec processeur Intel | [neoffice-desktop-1.5.1-x64.dmg](https://github.com/bvisible/neoffice-desktop-releases/releases/download/v1.5.1/neoffice-desktop-1.5.1-x64.dmg) |
+| Windows 10 et 11 | [neoffice-desktop-1.5.1-setup.exe](https://github.com/bvisible/neoffice-desktop-releases/releases/download/v1.5.1/neoffice-desktop-1.5.1-setup.exe) |
 
 Sur Mac, macOS 12 ou plus récent. Pour savoir quel Mac vous avez : menu Pomme, « À propos de ce Mac », ligne « Puce » ou « Processeur ».
 
