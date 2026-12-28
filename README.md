@@ -20,13 +20,13 @@ Neodesk vit dans la barre des menus du Mac et dans la zone de notification de Wi
 
 ## Télécharger
 
-Version actuelle : **1.5.7** — [toutes les versions](https://github.com/bvisible/neoffice-desktop-releases/releases)
+Version actuelle : **1.5.9** — [toutes les versions](https://github.com/bvisible/neoffice-desktop-releases/releases)
 
 | Ordinateur | Fichier |
 | --- | --- |
-| Mac avec puce Apple (M1 et suivants) | [neoffice-desktop-1.5.7-arm64.dmg](https://github.com/bvisible/neoffice-desktop-releases/releases/download/v1.5.7/neoffice-desktop-1.5.7-arm64.dmg) |
-| Mac avec processeur Intel | [neoffice-desktop-1.5.7-x64.dmg](https://github.com/bvisible/neoffice-desktop-releases/releases/download/v1.5.7/neoffice-desktop-1.5.7-x64.dmg) |
-| Windows 10 et 11 | [neoffice-desktop-1.5.7-setup.exe](https://github.com/bvisible/neoffice-desktop-releases/releases/download/v1.5.7/neoffice-desktop-1.5.7-setup.exe) |
+| Mac avec puce Apple (M1 et suivants) | [neoffice-desktop-1.5.9-arm64.dmg](https://github.com/bvisible/neoffice-desktop-releases/releases/download/v1.5.9/neoffice-desktop-1.5.9-arm64.dmg) |
+| Mac avec processeur Intel | [neoffice-desktop-1.5.9-x64.dmg](https://github.com/bvisible/neoffice-desktop-releases/releases/download/v1.5.9/neoffice-desktop-1.5.9-x64.dmg) |
+| Windows 10 et 11 | [neoffice-desktop-1.5.9-setup.exe](https://github.com/bvisible/neoffice-desktop-releases/releases/download/v1.5.9/neoffice-desktop-1.5.9-setup.exe) |
 
 Sur Mac, macOS 12 ou plus récent. Pour savoir quel Mac vous avez : menu Pomme, « À propos de ce Mac », ligne « Puce » ou « Processeur ».
 
@@ -60,7 +60,7 @@ Un clic sur l'icône ouvre Neodesk. Choisissez un projet et sa tâche : le chron
 
 ### La fenêtre, quand il faut de la place
 
-Le bouton à côté des réglages détache Neodesk en fenêtre : les onglets passent dans une barre latérale, la journée s'étale sur deux colonnes, et le courrier et le calendrier s'ajoutent. Sous les onglets, les conversations que vous avez épinglées. La croix la ferme et la remet sous son icône ; « — » la réduit dans le Dock, ou dans Stage Manager s'il est actif. En haut de la barre latérale, le logo Neoffice ; tout en bas, l'instance ouverte. Par défaut, Neodesk s'ouvre toujours sous l'icône.
+Le bouton à côté des réglages détache Neodesk en fenêtre : les onglets passent dans une barre latérale, la journée s'étale sur deux colonnes, et le courrier et le calendrier s'ajoutent. Sous les onglets, les conversations que vous avez épinglées. La croix la range : un clic sur l'icône la rouvre à la même place et à la même taille. Un bouton à côté de « — » revient au petit panneau ; « — » la réduit dans le Dock, ou dans Stage Manager s'il est actif. En haut de la barre latérale, le logo Neoffice ; tout en bas, l'instance ouverte. La première fois, Neodesk s'ouvre sous l'icône ; ensuite, comme vous l'avez laissé.
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="images/neodesk-window-today-dark.webp">
